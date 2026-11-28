@@ -50,4 +50,7 @@
 ## Git
 
 - commit 訊息格式：`{4位數題號}: {英文題名}`
-- 不要建立 remote、不要 push
+- remote 只有 `origin`（GitHub），不要另外建立 remote
+- `/log` commit 後，測試全過才 `git push origin main`
+- 只允許一般 push：禁止 force push（`--force`、`--force-with-lease`），禁止改寫已推送的歷史（amend、rebase、filter-branch 等）
+- push 失敗就停下來回報錯誤訊息，不要自己 pull、merge、rebase 或處理衝突

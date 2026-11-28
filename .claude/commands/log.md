@@ -39,9 +39,13 @@ argument-hint: <題號> <狀態>，卡點 ...，[其他解法要求]
    - 已有該題 → 只更新那一列；沒有 → 新增一列，維持依題號排序
    - 下次複習：狀態不是「自己寫出」→ 記錄日 + 2 天；「自己寫出」→ 記錄日 + 7 天
      （日期用 `python -c` 或 `date -d` 計算，不要心算）
-9. **git commit**：只加這次改到的檔案（解題檔、README.md、有更新的話加 `notes/python_syntax.md`），訊息 `{4位數題號}: {英文題名}`。不要 push、不要建 remote。
-10. **回報**：
+9. **git commit**：只加這次改到的檔案（解題檔、README.md、有更新的話加 `notes/python_syntax.md`），訊息 `{4位數題號}: {英文題名}`。不要建立新的 remote。
+10. **git push**：第 7 步測試全過才執行 `git push origin main`。
+   - 只允許一般 push：禁止 force push（`--force`、`--force-with-lease`），禁止改寫已推送的歷史（amend、rebase 等）
+   - **push 失敗：停下來回報錯誤訊息，不要自己 pull、merge、rebase 或處理衝突。**
+11. **回報**：
    - 檔案路徑
    - 測試結果（實際輸出）
    - README 新增或更新的那一列（註明是新增還是更新）
    - 速查表補了哪些語法（沒有就寫「無」）
+   - push 結果（實際輸出）
