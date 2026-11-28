@@ -2,6 +2,20 @@
 
 重新複習演算法的解題紀錄（Python 3）。
 
+## 關於這個 repo
+
+這是我重新複習演算法、準備面試的刷題紀錄，語言是 Python 3。
+
+所有解法都是我自己手寫、並在 LeetCode 上通過的。卡住時會請 Claude 給分層提示，總表的「狀態」欄會如實標記是「自己寫出」、「看提示」還是「看解答」。
+
+建檔、補齊註解與複雜度、撰寫測試、更新總表與複習排程由 Claude Code 負責，所以 commit 裡會出現 `Co-Authored-By: Claude`。
+
+工作流：
+
+- `/log`：寫完一題後記錄（建檔、測試、更新總表、commit）
+- `/review`：列出今天到期要複習的題目
+- [`notes/python_syntax.md`](notes/python_syntax.md)：跟著題目累積的 Python 語法速查表
+
 ## 檔名規則
 
 `solutions/{4 位數題號}_{snake_case 題名}.py`，例如 `0001_two_sum.py`。新題目從 `templates/solution_template.py` 複製。
