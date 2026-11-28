@@ -22,7 +22,22 @@
 
 ## list
 
-（尚無）
+- `[0] * n`：建立長度 n、全部為 0 的 list (0049)
+  ```python
+  count = [0] * 26
+  ```
+- `lst.append(x)`：把 x 加到 list 尾端 (0049)
+  ```python
+  groups[key].append(s)
+  ```
+- `list(iterable)`：轉成 list，例如把 `d.values()` 轉成真正的 list (0049)
+  ```python
+  return list(groups.values())
+  ```
+- `tuple(lst)`：轉成 tuple；tuple 不可變、可 hash，能當 dict key，list 不行 (0049)
+  ```python
+  key = tuple(count)
+  ```
 
 ## dict
 
@@ -37,6 +52,10 @@
 - `k in d`：檢查 key 是否存在，O(1) (0001)
   ```python
   if need in seen:
+  ```
+- `d.values()`：取出所有 value（要當 list 用需再包 `list()`）(0049)
+  ```python
+  list(groups.values())
   ```
 - `d.get(k, 0)`：取值，key 不存在時回傳預設值 0，不會 KeyError (0242)
   ```python
@@ -60,7 +79,14 @@
 
 ## 字串
 
-（尚無）
+- `''.join(iterable)`：把字元（字串）串接成一個字串 (0049)
+  ```python
+  ''.join(sorted("bca"))  # 'abc'
+  ```
+- `ord(c) - ord('a')`：把小寫字母轉成 0~25 的索引 (0049)
+  ```python
+  count[ord(c) - ord('a')] += 1
+  ```
 
 ## collections
 
@@ -79,6 +105,11 @@
 - `Counter(s) == Counter(t)`：比較兩邊每個元素的次數是否完全相同 (0242)
   ```python
   return Counter(s) == Counter(t)
+  ```
+- `defaultdict(list)`：key 不存在時自動建立預設值（這裡是空 list），需 `from collections import defaultdict` (0049)
+  ```python
+  groups = defaultdict(list)
+  groups[key].append(s)  # 不用先檢查 key 在不在
   ```
 
 ## 排序
