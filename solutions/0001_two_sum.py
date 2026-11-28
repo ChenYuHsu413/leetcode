@@ -7,6 +7,10 @@ https://leetcode.com/problems/two-sum/
 複雜度：時間 O(n)、空間 O(n)
 狀態：看提示
 卡點：一開始寫成 seen[x]，應為 seen[need]，造成 KeyError
+其他解法：
+1. 兩層迴圈暴力解：檢查每一對 i < j，nums[i] + nums[j] == target 就回傳 [i, j]
+   為什麼可行：窮舉所有數對，題目保證有解，一定找得到
+   複雜度：時間 O(n²)、空間 O(1)
 """
 
 class Solution:
