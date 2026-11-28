@@ -36,6 +36,7 @@
 | 題號 | 題目 | 難度 | 題型 | 日期 | 狀態 | 下次複習 |
 |------|------|------|------|------|------|----------|
 | 0001 | Two Sum | Easy | Hash Map | 2026-11-28 | 看提示 | 2026-11-30 |
+| 0036 | Valid Sudoku | Medium | Hash Set | 2026-11-28 | 看解答 | 2026-11-30 |
 | 0049 | Group Anagrams | Medium | Hash Map | 2026-11-28 | 看提示 | 2026-11-30 |
 | 0217 | Contains Duplicate | Easy | Hash Set | 2026-11-28 | 自己寫出 | 2026-12-05 |
 | 0238 | Product of Array Except Self | Medium | Prefix Product | 2026-11-28 | 看提示 | 2026-11-30 |

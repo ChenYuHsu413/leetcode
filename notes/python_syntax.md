@@ -24,6 +24,10 @@
   ```python
   prod if x == 0 else 0
   ```
+- `and` / `or` / `not`：邏輯運算，`or` 只要一個成立就是 True（不是 `||`、`&&`）(0036)
+  ```python
+  if v in rows[r] or v in cols[c] or v in boxes[b]:
+  ```
 
 ## 迴圈
 
@@ -42,6 +46,11 @@
 - `range(n - 1, -1, -1)`：從最後一個索引倒著走到索引 0（終點要寫 -1 才會包含 0）(0238)
   ```python
   for i in range(n - 1, -1, -1):  # n-1, ..., 1, 0
+  ```
+- `continue`：跳過這一輪剩下的程式，直接進下一輪 (0036)
+  ```python
+  if v == ".":
+      continue
   ```
 - `_`：用不到的變數慣例寫成 `_` (0347)
   ```python
@@ -77,6 +86,10 @@
 - `lst.count(x)`：數 x 在 list 裡出現幾次，O(n) (0238)
   ```python
   zeros = nums.count(0)
+  ```
+- `grid[r][c]`：二維 list 取第 r 列、第 c 行 (0036)
+  ```python
+  v = board[r][c]
   ```
 
 ## dict
