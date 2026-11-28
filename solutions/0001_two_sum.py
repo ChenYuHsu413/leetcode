@@ -11,11 +11,16 @@ https://leetcode.com/problems/two-sum/
 
 class Solution:
     def twoSum(self, nums, target):
+        # 建立一個dict紀錄有看過的數字的位置 seen[數字] = 位置
         seen = {}
         for i, x in enumerate(nums):
+            # 找出所需數字
             need = target - x
+            # 如果所需數字曾經出現過
             if need in seen:
+                # 直接回傳之前記下的位置跟當前數字位置
                 return [seen[need], i]
+            # 所需數字沒出現過的話, 存進見過數字dict
             seen[x] = i
 
 
