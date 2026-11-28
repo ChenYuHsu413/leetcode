@@ -38,5 +38,6 @@
 | 0001 | Two Sum | Easy | Hash Map | 2026-11-28 | 看提示 | 2026-11-30 |
 | 0049 | Group Anagrams | Medium | Hash Map | 2026-11-28 | 看提示 | 2026-11-30 |
 | 0217 | Contains Duplicate | Easy | Hash Set | 2026-11-28 | 自己寫出 | 2026-12-05 |
+| 0238 | Product of Array Except Self | Medium | Prefix Product | 2026-11-28 | 看提示 | 2026-11-30 |
 | 0242 | Valid Anagram | Easy | Hash Map | 2026-11-28 | 看提示 | 2026-11-30 |
 | 0347 | Top K Frequent Elements | Medium | Hash Map + Heap | 2026-11-28 | 自己寫出 | 2026-12-05 |

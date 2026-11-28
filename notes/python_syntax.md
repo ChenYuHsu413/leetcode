@@ -8,6 +8,22 @@
   ```python
   return True
   ```
+- `len(x)`：取得 list、字串、dict 等的長度 (0242)
+  ```python
+  if len(s) != len(t):
+  ```
+- `x *= y`：等同 `x = x * y`，`+=`、`-=` 同理 (0238)
+  ```python
+  right *= nums[i]
+  ```
+- `a // b`：整數除法（無條件捨去到較小的整數），`/` 會得到 float (0238)
+  ```python
+  7 // 2  # 3；7 / 2 = 3.5
+  ```
+- `a if 條件 else b`：一行的 if-else 運算式 (0238)
+  ```python
+  prod if x == 0 else 0
+  ```
 
 ## 迴圈
 
@@ -22,6 +38,10 @@
 - `range(a, b, -1)`：第三個參數是步長，-1 代表倒著走，從 a 到 b+1（不含 b）(0347)
   ```python
   for c in range(n, 0, -1):  # n, n-1, ..., 1
+  ```
+- `range(n - 1, -1, -1)`：從最後一個索引倒著走到索引 0（終點要寫 -1 才會包含 0）(0238)
+  ```python
+  for i in range(n - 1, -1, -1):  # n-1, ..., 1, 0
   ```
 - `_`：用不到的變數慣例寫成 `_` (0347)
   ```python
@@ -53,6 +73,10 @@
 - `[[] for _ in range(n)]`：建立 n 個獨立的空 list（不能寫 `[[]] * n`，那會是同一個 list 的 n 份參照）(0347)
   ```python
   buckets = [[] for _ in range(len(nums) + 1)]
+  ```
+- `lst.count(x)`：數 x 在 list 裡出現幾次，O(n) (0238)
+  ```python
+  zeros = nums.count(0)
   ```
 
 ## dict
