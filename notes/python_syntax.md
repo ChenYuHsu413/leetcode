@@ -15,9 +15,17 @@
   ```python
   for i, x in enumerate(nums):  # i=0, x=nums[0] ...
   ```
-- `range(a, b)`：產生 a 到 b-1 的整數，不含 b (尚未出現)
+- `range(a, b)`：產生 a 到 b-1 的整數，不含 b (0347)
   ```python
   for j in range(i + 1, n):  # i+1, i+2, ..., n-1
+  ```
+- `range(a, b, -1)`：第三個參數是步長，-1 代表倒著走，從 a 到 b+1（不含 b）(0347)
+  ```python
+  for c in range(n, 0, -1):  # n, n-1, ..., 1
+  ```
+- `_`：用不到的變數慣例寫成 `_` (0347)
+  ```python
+  for item, _ in count.most_common(k):  # 不需要次數
   ```
 
 ## list
@@ -38,6 +46,14 @@
   ```python
   key = tuple(count)
   ```
+- `[運算式 for x in iterable]`：list comprehension，一行建立新 list (0347)
+  ```python
+  [item for item, _ in count.most_common(k)]  # 只取元素
+  ```
+- `[[] for _ in range(n)]`：建立 n 個獨立的空 list（不能寫 `[[]] * n`，那會是同一個 list 的 n 份參照）(0347)
+  ```python
+  buckets = [[] for _ in range(len(nums) + 1)]
+  ```
 
 ## dict
 
@@ -56,6 +72,10 @@
 - `d.values()`：取出所有 value（要當 list 用需再包 `list()`）(0049)
   ```python
   list(groups.values())
+  ```
+- `d.items()`：同時取出 key 和 value (0347)
+  ```python
+  for x, c in count.items():
   ```
 - `d.get(k, 0)`：取值，key 不存在時回傳預設值 0，不會 KeyError (0242)
   ```python
@@ -98,7 +118,7 @@
   ```python
   cnt["z"]  # 0
   ```
-- `cnt.most_common(n)`：取出現次數最多的前 n 個，回傳 `[(元素, 次數), ...]` (尚未出現)
+- `cnt.most_common(n)`：取出現次數最多的前 n 個，回傳 `[(元素, 次數), ...]` (0347)
   ```python
   Counter("aab").most_common(1)  # [('a', 2)]
   ```
